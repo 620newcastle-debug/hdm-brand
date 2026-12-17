@@ -1,0 +1,84 @@
+/* Happy Day Movers — brand tokens (from the Brand Standards guide, Nov 2026)
+   Load Rubik from Google Fonts:
+   https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600&display=swap
+   Light theme = default (white ground). Navy theme = add data-theme="navy" (customer pages, email, portal). */
+
+:root {
+  /* Brand colors */
+  --navy: #043461;          /* primary, ~60% */
+  --navy-deep: #032C55;     /* headers, footers */
+  --navy-raised: #0A3F72;   /* tiles/cards on navy */
+  --navy-line: #1F4E7E;     /* hairlines on navy */
+  --sky: #1DBAF9;           /* accent, ~15% — never text on white */
+  --sky-ink: #0B5C99;       /* readable sky on white */
+  --sky-tint: #EAF8FF;
+  --sunshine: #FDCF14;      /* the ONE primary button per screen — never text on white */
+  --sunshine-hover: #F2C200;
+  --on-sunshine: #043461;   /* text on sunshine is always navy */
+  --kraft: #B98955;         /* logo box only */
+  --white: #FFFFFF;
+  --pattern-ink: #0B4A85;   /* Happy Day Navy pattern only */
+  --pattern-ink-2: #1A5A99; /* Happy Day Navy pattern only */
+
+  /* Theme colors (light) */
+  --page: #F4F8FC;
+  --surface: #FFFFFF;
+  --ink: #043461;
+  --ink-soft: #2F3E52;
+  --ink-muted: #4A5A6E;
+  --line: #DCE5EE;
+  --field-border: #8E9FB0;
+  --accent: var(--navy);    /* links, outline buttons */
+
+  /* Status */
+  --good: #17703D;
+  --bad: #C2412D;
+  --error: #A3261B;
+  --error-bg: #FDECEA;
+  --warn-bg: #FFF4DE;
+  --warn-ink: #6B4A12;
+  --star: #FBBC04;          /* review stars only */
+
+  /* Type */
+  --font-display: "Rubik", "Arial Black", Arial, sans-serif;
+  --font-sans: "Rubik", Arial, system-ui, sans-serif;
+
+  /* Spacing */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 40px; --space-12: 72px;
+
+  /* Radius */
+  --radius-sm: 8px; --radius-field: 10px; --radius-md: 12px;
+  --radius-lg: 18px; --radius-badge: 28px; --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 6px rgba(0,0,0,.12), 0 12px 30px rgba(0,0,0,.18);
+  --shadow-soft: 0 1px 2px rgba(16,24,40,.06), 0 4px 14px rgba(16,24,40,.08);
+}
+
+[data-theme="navy"] {
+  --page: #043461;
+  --surface: #0A3F72;
+  --ink: #FFFFFF;
+  --ink-soft: #E3EDF6;
+  --ink-muted: #BCD0E4;
+  --line: #1F4E7E;
+  --field-border: #5B7EA3;
+  --accent: var(--sunshine);
+}
+
+/* Type scale */
+.hdm-hero    { font: 900 72px/76px var(--font-display); letter-spacing: -1px; }
+.hdm-h1      { font: 900 52px/56px var(--font-display); letter-spacing: -1px; }
+.hdm-h2      { font: 900 36px/42px var(--font-display); letter-spacing: -0.5px; }
+.hdm-h3      { font: 800 24px/30px var(--font-display); }
+.hdm-price   { font: 900 64px/64px var(--font-display); letter-spacing: -1.5px; }
+.hdm-button  { font: 700 17px/20px var(--font-sans); letter-spacing: .12em; text-transform: uppercase; }
+.hdm-label   { font: 700 15px/20px var(--font-sans); }
+.hdm-eyebrow { font: 700 13px/16px var(--font-sans); letter-spacing: .2em; text-transform: uppercase; }
+.hdm-tagline { font: italic 600 24px/30px var(--font-sans); }
+.hdm-lede    { font: 400 20px/30px var(--font-sans); }
+.hdm-body    { font: 400 17px/26px var(--font-sans); }   /* never below 16px for customers */
+.hdm-caption { font: 400 14px/20px var(--font-sans); color: var(--ink-muted); }
+
+/* Sizing rules: buttons 56px tall, fields 54px, tap targets at least 44px. */

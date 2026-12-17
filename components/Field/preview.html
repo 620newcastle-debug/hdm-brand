@@ -1,0 +1,11 @@
+<!-- @dsCard group="Forms" height=270 subtitle="Default, focus hint and error" -->
+<style>
+  html,body{margin:0;background:#fff;font-family:"Rubik",Arial,sans-serif}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:24px}
+</style>
+<div class="grid">
+  <div class="hdm-field"><label for="a">First name</label><input id="a" value="Sarah"><div class="hdm-hint">So your crew lead can say hi.</div></div>
+  <div class="hdm-field"><label for="b">Moving date</label><select id="b"><option>Saturday, Nov 14</option></select></div>
+  <div class="hdm-field"><label for="c">Phone</label><input id="c" value="312-55" aria-invalid="true"><div class="hdm-err">Add the full 10-digit number.</div></div>
+  <div class="hdm-field"><label for="d">Zip code</label><input id="d" placeholder="60601"></div>
+</div>

@@ -1,0 +1,52 @@
+/* Happy Day Movers components: plain HTML classes, no JavaScript. Rubik from Google Fonts. */
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600&display=swap");
+
+.hdm { font-family: "Rubik", Arial, system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: var(--ink, #043461); }
+.hdm-display { font-family: "Rubik", "Arial Black", Arial, sans-serif; font-weight: 900; letter-spacing: -1px; line-height: 1.05; margin: 0; }
+.hdm-hl { color: var(--sunshine, #FDCF14); }
+.hdm-eyebrow { font-weight: 700; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--sky, #1DBAF9); }
+.hdm-tagline { font-weight: 600; font-style: italic; }
+
+/* Button */
+.hdm-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: var(--radius-md, 12px); border: 2px solid transparent; font-family: "Rubik", Arial, sans-serif; font-weight: 700; font-size: 17px; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; cursor: pointer; white-space: nowrap; box-sizing: border-box; }
+.hdm-btn--sun { background: var(--sunshine, #FDCF14); color: var(--on-sunshine, #043461); }
+.hdm-btn--sun:hover { background: var(--sunshine-hover, #F2C200); }
+.hdm-btn--navy { background: var(--navy, #043461); color: #fff; }
+.hdm-btn--navy:hover { background: var(--navy-deep, #032C55); }
+.hdm-btn--outline { background: transparent; color: var(--navy, #043461); border-color: var(--navy, #043461); }
+.hdm-btn--outline:hover { background: var(--sky-tint, #EAF8FF); }
+.hdm-btn--ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.85); }
+.hdm-btn--ghost:hover { border-color: var(--sunshine, #FDCF14); }
+.hdm-btn--sm { min-height: 46px; font-size: 15px; padding: 0 18px; }
+.hdm-btn:focus-visible { outline: 3px solid var(--sky, #1DBAF9); outline-offset: 3px; }
+
+/* Card */
+.hdm-card { background: #fff; color: #043461; border-radius: var(--radius-lg, 18px); box-shadow: 0 1px 2px rgba(16,24,40,.06), 0 4px 14px rgba(16,24,40,.08); padding: 24px; }
+.hdm-card--on-navy { box-shadow: 0 2px 6px rgba(0,0,0,.12), 0 12px 30px rgba(0,0,0,.18); }
+.hdm-card--accent { border-top: 8px solid var(--sky, #1DBAF9); }
+.hdm-card--navy { background: var(--navy-raised, #0A3F72); color: #fff; border: 1px solid var(--navy-line, #1F4E7E); box-shadow: none; }
+
+/* Field */
+.hdm-field label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 6px; color: #2F3E52; }
+.hdm-field input, .hdm-field select { box-sizing: border-box; width: 100%; height: 54px; border: 1.5px solid #8E9FB0; border-radius: var(--radius-field, 10px); padding: 0 14px; font: inherit; font-size: 17px; color: #043461; background: #fff; }
+.hdm-field input:focus-visible, .hdm-field select:focus-visible { outline: 3px solid var(--sky, #1DBAF9); outline-offset: 1px; border-color: var(--navy, #043461); }
+.hdm-field input[aria-invalid="true"] { border-color: var(--bad, #C2412D); }
+.hdm-field .hdm-hint { color: #4A5A6E; font-size: 14px; margin-top: 4px; }
+.hdm-field .hdm-err { color: var(--bad, #C2412D); font-size: 14px; font-weight: 700; margin-top: 4px; }
+
+/* Chip */
+.hdm-chip { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px solid var(--navy-line, #1F4E7E); font-weight: 600; font-size: 15px; color: #E3EDF6; box-sizing: border-box; }
+.hdm-chip--sun { background: var(--sunshine, #FDCF14); border-color: var(--sunshine, #FDCF14); color: var(--on-sunshine, #043461); }
+.hdm-chip--light { border-color: #DCE5EE; color: #043461; background: #fff; }
+
+/* Numbered steps */
+.hdm-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: hdmstep; }
+.hdm-steps li { display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.4; }
+.hdm-steps li::before { counter-increment: hdmstep; content: counter(hdmstep); flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--navy, #043461); color: var(--sunshine, #FDCF14); font-family: "Rubik", "Arial Black", sans-serif; font-weight: 900; font-size: 16px; display: flex; align-items: center; justify-content: center; }
+.hdm-steps small { display: block; font-size: 14px; color: #4A5A6E; }
+
+/* Service badge */
+.hdm-badge { display: flex; gap: 16px; align-items: center; background: var(--navy, #043461); border: 4px solid var(--sunshine, #FDCF14); border-radius: var(--radius-badge, 28px); padding: 16px 20px; }
+.hdm-badge svg { width: 52px; height: 52px; flex: none; }
+.hdm-badge__name { font-family: "Rubik", "Arial Black", sans-serif; font-weight: 900; font-size: 26px; line-height: 1; letter-spacing: -.5px; color: #fff; }
+.hdm-badge__sub { margin-top: 6px; font-weight: 700; font-size: 12px; letter-spacing: .2em; color: var(--sunshine, #FDCF14); }
